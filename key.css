@@ -1,0 +1,41 @@
+button{
+    height: 50px; 
+    width: 75px; 
+    background-color: black;
+    color: aliceblue;
+    background-image: url(image.png);
+    
+
+ 
+}
+.first{
+    display: flex;  
+    /* column-gap: 6px; */
+    /* align-items: center; */
+    justify-content: center;
+}
+.keyboard{
+    
+    /* width: 50vw; */
+    height: 100vh;
+    padding: 80px 80px;
+    /* display: grid; */
+    /* row-gap: 1px; */
+    /* column-gap: 1px; */
+    
+}
+.second{
+    display: flex;
+    justify-content: center;
+    row-gap: 30px;
+}
+.third{
+    display: flex;
+    justify-content: center;
+    row-gap: 100%;
+
+}
+.forth{
+    display: flex;
+    justify-content: center;
+}
